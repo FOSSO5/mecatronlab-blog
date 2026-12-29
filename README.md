@@ -5,6 +5,7 @@ Ce dépôt rassemble les documents à télécharger du blog [MECATRONLAB](https:
 ## Documents
 
 - [Réfrigérateur solaire à adsorption gel de silice/eau : étude expérimentale et simulation sous COMSOL Multiphysics](documents/refrigerateur-solaire-adsorption-etude-complete.pdf) (PDF, 196 pages, 6,9 Mo)
+  - Présentation du document : [Réfrigérateur solaire à adsorption : l'étude complète en PDF](https://mecatronlab.blogspot.com/2026/12/refrigerateur-solaire-adsorption-letude.html)
 
 ## Pages de thème
 
