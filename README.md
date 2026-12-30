@@ -7,7 +7,8 @@ Ce dépôt rassemble les documents à télécharger du blog [MECATRONLAB](https:
 - [Réfrigérateur solaire à adsorption gel de silice/eau : étude expérimentale et simulation sous COMSOL Multiphysics](documents/refrigerateur-solaire-adsorption-etude-complete.pdf) (PDF, 196 pages, 6,9 Mo)
   - Présentation du document : [Réfrigérateur solaire à adsorption : l'étude complète](https://mecatronlab.blogspot.com/2026/12/refrigerateur-solaire-adsorption-letude.html)
 - [Carte interactive de la revue de la littérature](revue-litterature/carte-revue-litterature.html) (94 références ; à télécharger puis à ouvrir dans un navigateur, ou à lire dans l'article ci-dessus)
-- Fichiers VOSviewer de cette carte : [map](revue-litterature/vosviewer_map.txt), [network](revue-litterature/vosviewer_network.txt), [VOSviewer Online](revue-litterature/vosviewer_online.json)
+- [Carte enrichie](revue-litterature/carte-revue-enrichie.html) (96 références, avec les COP, les pays et une fiche par référence), présentée dans [l'état de l'art](https://mecatronlab.blogspot.com/2026/12/refrigerateur-solaire-adsorption-etat.html)
+- Fichiers VOSviewer de la première carte : [map](revue-litterature/vosviewer_map.txt), [network](revue-litterature/vosviewer_network.txt), [VOSviewer Online](revue-litterature/vosviewer_online.json)
 
 ## Pages de thème
 
@@ -19,6 +20,7 @@ Ce dépôt rassemble les documents à télécharger du blog [MECATRONLAB](https:
 
 ### Le réfrigérateur solaire et son cycle
 
+- [Réfrigérateur solaire à adsorption : état de l'art et carte interactive](https://mecatronlab.blogspot.com/2026/12/refrigerateur-solaire-adsorption-etat.html)
 - [Réfrigérateur solaire à adsorption : du modèle simple au 3D, la démarche et les résultats](https://mecatronlab.blogspot.com/2026/12/refrigerateur-solaire-adsorption-du.html)
 - [Réfrigérateur solaire à adsorption : principe de fonctionnement et cycle](https://mecatronlab.blogspot.com/2026/10/produire-du-froid-sar.html)
 - [Comment fonctionne un réfrigérateur solaire à adsorption ? Le cycle heure par heure](https://mecatronlab.blogspot.com/2026/12/vingt-quatre-heures-dans-la-vie-dun.html)
