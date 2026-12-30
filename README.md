@@ -5,7 +5,9 @@ Ce dépôt rassemble les documents à télécharger du blog [MECATRONLAB](https:
 ## Documents
 
 - [Réfrigérateur solaire à adsorption gel de silice/eau : étude expérimentale et simulation sous COMSOL Multiphysics](documents/refrigerateur-solaire-adsorption-etude-complete.pdf) (PDF, 196 pages, 6,9 Mo)
-  - Présentation du document : [Réfrigérateur solaire à adsorption : l'étude complète en PDF](https://mecatronlab.blogspot.com/2026/12/refrigerateur-solaire-adsorption-letude.html)
+  - Présentation du document : [Réfrigérateur solaire à adsorption : l'étude complète](https://mecatronlab.blogspot.com/2026/12/refrigerateur-solaire-adsorption-letude.html)
+- [Carte interactive de la revue de la littérature](revue-litterature/carte-revue-litterature.html) (94 références ; à télécharger puis à ouvrir dans un navigateur, ou à lire dans l'article ci-dessus)
+- Fichiers VOSviewer de cette carte : [map](revue-litterature/vosviewer_map.txt), [network](revue-litterature/vosviewer_network.txt), [VOSviewer Online](revue-litterature/vosviewer_online.json)
 
 ## Pages de thème
 

@@ -1,0 +1,2834 @@
+{
+ "config": {
+  "terminology": {
+   "item": "Référence",
+   "items": "Références",
+   "link": "Co-citation",
+   "links": "Co-citations",
+   "link_strength": "Nombre de paragraphes",
+   "total_link_strength": "Total des co-citations"
+  },
+  "color_schemes": {
+   "cluster_colors": [
+    {
+     "cluster": 1,
+     "color": "#1F3864"
+    },
+    {
+     "cluster": 2,
+     "color": "#D9480F"
+    },
+    {
+     "cluster": 3,
+     "color": "#2B8A3E"
+    },
+    {
+     "cluster": 4,
+     "color": "#2E74B5"
+    },
+    {
+     "cluster": 5,
+     "color": "#7048E8"
+    },
+    {
+     "cluster": 6,
+     "color": "#C2255C"
+    },
+    {
+     "cluster": 7,
+     "color": "#7F8C9D"
+    }
+   ]
+  },
+  "parameters": {
+   "item_size_variation": 0.6
+  }
+ },
+ "network": {
+  "items": [
+   {
+    "id": 1,
+    "label": "Alam et al. 2000",
+    "x": 0.011,
+    "y": -0.0031,
+    "cluster": 3,
+    "weights": {
+     "Citations dans l’étude": 1,
+     "Liens": 5
+    },
+    "description": "<b>Alam et al. 2000</b><br>Alam, K.C.A., Saha, B.B., Kang, Y.T., Akisawa, A., Kashiwagi, T., 2000. Heat exchanger design effect on the system performance of silica gel adsorption refrigeration systems. International Journal of Heat and Mass Transfer 43, 4419–4431.",
+    "scores": {
+     "Année": 2000
+    }
+   },
+   {
+    "id": 2,
+    "label": "Arasteh et al. 1989",
+    "x": -0.0883,
+    "y": -0.0805,
+    "cluster": 5,
+    "weights": {
+     "Citations dans l’étude": 1,
+     "Liens": 3
+    },
+    "description": "<b>Arasteh et al. 1989</b><br>Arasteh, D.K., Reilly, M.S., Rubin, M.D., 1989. A versatile procedure for calculating heat transfer through windows. ASHRAE Transactions 95 (2).",
+    "scores": {
+     "Année": 1989
+    }
+   },
+   {
+    "id": 3,
+    "label": "ARSEL 2022",
+    "x": 0.0984,
+    "y": -0.1248,
+    "cluster": 7,
+    "weights": {
+     "Citations dans l’étude": 2,
+     "Liens": 5
+    },
+    "description": "<b>ARSEL 2022</b><br>ARSEL, 2022. Rapport sur l’accès à l’électricité et la fourniture d’énergie au Cameroun. Agence de Régulation du Secteur de l’Électricité, Yaoundé, Cameroun.",
+    "scores": {
+     "Année": 2022
+    }
+   },
+   {
+    "id": 4,
+    "label": "Belyanovskaya et al. 2019",
+    "x": -0.0207,
+    "y": 0.0147,
+    "cluster": 2,
+    "weights": {
+     "Citations dans l’étude": 1,
+     "Liens": 2
+    },
+    "description": "<b>Belyanovskaya et al. 2019</b><br>Belyanovskaya, E.A., Pustovoy, G.N., Sukhyy, K.M., Sergiyenko, Y.O., Yeromin, O.O., Prokopenko, E.M., Gubinskyi, M.V., Kizek, J., Lukáč, L., 2019. Adsorptive solar refrigerators based on composite adsorbents ‘silica gel – sodium sulphate’. Civil and Environmental Engineering Reports 29 (3), 200–208. https://doi.org/10.2478/ceer-2019-0035",
+    "scores": {
+     "Année": 2019
+    },
+    "url": "https://doi.org/10.2478/ceer-2019-0035"
+   },
+   {
+    "id": 5,
+    "label": "Bergman et al. 2011",
+    "x": -0.9857,
+    "y": -0.1719,
+    "cluster": 5,
+    "weights": {
+     "Citations dans l’étude": 7,
+     "Liens": 0
+    },
+    "description": "<b>Bergman et al. 2011</b><br>Bergman, T.L., Lavine, A.S., Incropera, F.P., DeWitt, D.P., 2011. Fundamentals of Heat and Mass Transfer, 7e éd. John Wiley &amp; Sons, Hoboken.",
+    "scores": {
+     "Année": 2011
+    }
+   },
+   {
+    "id": 6,
+    "label": "Boukredime 2017",
+    "x": -0.0747,
+    "y": -0.0511,
+    "cluster": 4,
+    "weights": {
+     "Citations dans l’étude": 5,
+     "Liens": 4
+    },
+    "description": "<b>Boukredime 2017</b><br>Boukredime, S., 2017. Évaluation des performances d’une machine frigorifique hybride à absorption/éjection (Mémoire de Master). Université Badji Mokhtar Annaba, Algérie.",
+    "scores": {
+     "Année": 2017
+    }
+   },
+   {
+    "id": 7,
+    "label": "Bouzeffour et al. 2016",
+    "x": -0.0116,
+    "y": -0.0531,
+    "cluster": 2,
+    "weights": {
+     "Citations dans l’étude": 10,
+     "Liens": 17
+    },
+    "description": "<b>Bouzeffour et al. 2016</b><br>Bouzeffour, F., Khelidj, B., Abbes, M.T., 2016. Experimental investigation of a solar adsorption refrigeration system working with silicagel/water pair: A case study for Bou-Ismail solar data. Solar Energy 131, 165–175.",
+    "scores": {
+     "Année": 2016
+    }
+   },
+   {
+    "id": 8,
+    "label": "Brites et al. 2016",
+    "x": -0.0134,
+    "y": -0.0797,
+    "cluster": 2,
+    "weights": {
+     "Citations dans l’étude": 19,
+     "Liens": 11
+    },
+    "description": "<b>Brites et al. 2016</b><br>Brites, G.J.V.N., Costa, J.J., Costa, V.A.F., 2016. Influence of the design parameters on the overall performance of a solar adsorption refrigerator. Renewable Energy 86, 238–250.",
+    "scores": {
+     "Année": 2016
+    }
+   },
+   {
+    "id": 9,
+    "label": "Capteurs solaires thermiques plans s.d.",
+    "x": -0.0454,
+    "y": -0.1222,
+    "cluster": 5,
+    "weights": {
+     "Citations dans l’étude": 1,
+     "Liens": 3
+    },
+    "description": "<b>Capteurs solaires thermiques plans s.d.</b><br>Capteurs solaires thermiques plans, s.d. Cours de capteurs solaires à basse température, chapitre 3 (document pédagogique, référence interne du projet)."
+   },
+   {
+    "id": 10,
+    "label": "Carman 1937",
+    "x": -0.8995,
+    "y": -0.422,
+    "cluster": 5,
+    "weights": {
+     "Citations dans l’étude": 1,
+     "Liens": 0
+    },
+    "description": "<b>Carman 1937</b><br>Carman, P.C., 1937. Fluid flow through granular beds. Transactions of the Institution of Chemical Engineers 15, 150–166.",
+    "scores": {
+     "Année": 1937
+    }
+   },
+   {
+    "id": 11,
+    "label": "Chauhan et al. 2022",
+    "x": -0.0349,
+    "y": 0.9232,
+    "cluster": 4,
+    "weights": {
+     "Citations dans l’étude": 1,
+     "Liens": 4
+    },
+    "description": "<b>Chauhan et al. 2022</b><br>Chauhan, P.R., Kaushik, S.C., Tyagi, S.K., 2022. Current status and technological advancements in adsorption refrigeration systems: A review. Renewable and Sustainable Energy Reviews 154, 111808. https://doi.org/10.1016/j.rser.2021.111808",
+    "scores": {
+     "Année": 2022
+    },
+    "url": "https://doi.org/10.1016/j.rser.2021.111808"
+   },
+   {
+    "id": 12,
+    "label": "Chekirou 2008",
+    "x": -0.0291,
+    "y": -0.0917,
+    "cluster": 2,
+    "weights": {
+     "Citations dans l’étude": 3,
+     "Liens": 6
+    },
+    "description": "<b>Chekirou 2008</b><br>Chekirou, W., 2008. Étude et analyse d’une machine frigorifique solaire à adsorption (Thèse de doctorat). Université Mentouri de Constantine, Algérie.",
+    "scores": {
+     "Année": 2008
+    }
+   },
+   {
+    "id": 13,
+    "label": "Choi et al. 2025",
+    "x": -0.026,
+    "y": 0.931,
+    "cluster": 4,
+    "weights": {
+     "Citations dans l’étude": 1,
+     "Liens": 4
+    },
+    "description": "<b>Choi et al. 2025</b><br>Choi, J.-K., Paudel, A., Karki, B., Bradley, K., Quinn, N., Ciric, A., 2025. Comprehensive reviews on technological and life cycle environmental aspects of solar–thermal adsorption refrigerator. Resources, Environment and Sustainability 19, 100195. https://doi.org/10.1016/j.resenv.2025.100195",
+    "scores": {
+     "Année": 2025
+    },
+    "url": "https://doi.org/10.1016/j.resenv.2025.100195"
+   },
+   {
+    "id": 14,
+    "label": "Chua et al. 1999",
+    "x": -0.1076,
+    "y": -0.0411,
+    "cluster": 3,
+    "weights": {
+     "Citations dans l’étude": 2,
+     "Liens": 4
+    },
+    "description": "<b>Chua et al. 1999</b><br>Chua, H.T., Ng, K.C., Malek, A., Kashiwagi, T., Akisawa, A., Saha, B.B., 1999. Modeling the performance of two-bed, silica gel-water adsorption chillers. International Journal of Refrigeration 22, 194–204.",
+    "scores": {
+     "Année": 1999
+    }
+   },
+   {
+    "id": 15,
+    "label": "Churchill & Chu 1975",
+    "x": -0.4403,
+    "y": 0.842,
+    "cluster": 5,
+    "weights": {
+     "Citations dans l’étude": 1,
+     "Liens": 0
+    },
+    "description": "<b>Churchill &amp; Chu 1975</b><br>Churchill, S.W., Chu, H.H.S., 1975. Correlating equations for laminar and turbulent free convection from a vertical plate. International Journal of Heat and Mass Transfer 18, 1323–1329.",
+    "scores": {
+     "Année": 1975
+    }
+   },
+   {
+    "id": 16,
+    "label": "Churchill & Usagi 1972",
+    "x": 0.9529,
+    "y": 0.0236,
+    "cluster": 5,
+    "weights": {
+     "Citations dans l’étude": 1,
+     "Liens": 0
+    },
+    "description": "<b>Churchill &amp; Usagi 1972</b><br>Churchill, S.W., Usagi, R., 1972. A general expression for the correlation of rates of transfer and other phenomena. AIChE Journal 18, 1121–1128.",
+    "scores": {
+     "Année": 1972
+    }
+   },
+   {
+    "id": 17,
+    "label": "Coleman & Steele 2018",
+    "x": 0.5892,
+    "y": 0.7336,
+    "cluster": 5,
+    "weights": {
+     "Citations dans l’étude": 2,
+     "Liens": 0
+    },
+    "description": "<b>Coleman &amp; Steele 2018</b><br>Coleman, H.W., Steele, W.G., 2018. Experimentation, Validation, and Uncertainty Analysis for Engineers, 4e éd. John Wiley &amp; Sons, Hoboken.",
+    "scores": {
+     "Année": 2018
+    }
+   },
+   {
+    "id": 18,
+    "label": "Critoph 1994",
+    "x": 0.0579,
+    "y": -0.0569,
+    "cluster": 2,
+    "weights": {
+     "Citations dans l’étude": 2,
+     "Liens": 2
+    },
+    "description": "<b>Critoph 1994</b><br>Critoph, R.E., 1994. An ammonia carbon solar refrigerator for vaccine cooling. Renewable Energy 5, 502–508.",
+    "scores": {
+     "Année": 1994
+    }
+   },
+   {
+    "id": 19,
+    "label": "Delporte et al. 2009",
+    "x": -0.0149,
+    "y": -0.1002,
+    "cluster": 2,
+    "weights": {
+     "Citations dans l’étude": 7,
+     "Liens": 5
+    },
+    "description": "<b>Delporte et al. 2009</b><br>Delporte, L., Dubuisson, J., Fourez, A., Urbain, F., Werth, A., 2009. Développement d’un prototype de frigo solaire destiné à la conservation des vaccins (Rapport de projet MA1, tuteur : L. Lonys). Faculté des Sciences Appliquées, Université Libre de Bruxelles, Belgique.",
+    "scores": {
+     "Année": 2009
+    }
+   },
+   {
+    "id": 20,
+    "label": "Desmons 2015",
+    "x": -0.0385,
+    "y": -0.0876,
+    "cluster": 4,
+    "weights": {
+     "Citations dans l’étude": 12,
+     "Liens": 6
+    },
+    "description": "<b>Desmons 2015</b><br>Desmons, J., 2015. Aide-mémoire du froid industriel. Dunod, Paris.",
+    "scores": {
+     "Année": 2015
+    }
+   },
+   {
+    "id": 21,
+    "label": "Diallo et al. 2025",
+    "x": -0.8351,
+    "y": 0.4545,
+    "cluster": 2,
+    "weights": {
+     "Citations dans l’étude": 2,
+     "Liens": 0
+    },
+    "description": "<b>Diallo et al. 2025</b><br>Diallo, A., Ouedraogo, A., Guengane, H., Ouedraogo, W.P.G., Konfé, A., Kam, S., Bathiebo, D.J., 2025. Numerical and experimental study of a continuous refrigeration production system by adsorption. Smart Grid and Renewable Energy 16, 111–130.",
+    "scores": {
+     "Année": 2025
+    }
+   },
+   {
+    "id": 22,
+    "label": "Djebiret 2019",
+    "x": 0.0033,
+    "y": -0.0343,
+    "cluster": 3,
+    "weights": {
+     "Citations dans l’étude": 7,
+     "Liens": 10
+    },
+    "description": "<b>Djebiret 2019</b><br>Djebiret, M.A., 2019. Contribution à l’étude des échangeurs de chaleur utilisés dans les réfrigérateurs solaires à adsorption (Thèse de doctorat). Université Mohamed Khider Biskra, Algérie.",
+    "scores": {
+     "Année": 2019
+    }
+   },
+   {
+    "id": 23,
+    "label": "Djebiret et al. 2015",
+    "x": 0.0126,
+    "y": -0.0164,
+    "cluster": 3,
+    "weights": {
+     "Citations dans l’étude": 3,
+     "Liens": 6
+    },
+    "description": "<b>Djebiret et al. 2015</b><br>Djebiret, M.A., Ouali, M., Mokrane, M., Hatraf, N., Kasbadji-Merzouk, N., 2015. Étude paramétrique d’un cycle à simple effet d’une machine frigorifique d’adsorption. International Journal of Scientific Research 4, 211–215.",
+    "scores": {
+     "Année": 2015
+    }
+   },
+   {
+    "id": 24,
+    "label": "Djongyang et al. 2012",
+    "x": 0.1552,
+    "y": -0.9749,
+    "cluster": 6,
+    "weights": {
+     "Citations dans l’étude": 1,
+     "Liens": 0
+    },
+    "description": "<b>Djongyang et al. 2012</b><br>Djongyang, N., Tchinda, R., Njomo, D., 2012. Estimation of some comfort parameters for sleeping environments in dry-tropical sub-Saharan Africa region. Energy Conversion and Management 58, 110–119.",
+    "scores": {
+     "Année": 2012
+    }
+   },
+   {
+    "id": 25,
+    "label": "Duffie & Beckman 2013",
+    "x": -0.0264,
+    "y": -0.1313,
+    "cluster": 5,
+    "weights": {
+     "Citations dans l’étude": 12,
+     "Liens": 8
+    },
+    "description": "<b>Duffie &amp; Beckman 2013</b><br>Duffie, J.A., Beckman, W.A., 2013. Solar Engineering of Thermal Processes, 4e éd. John Wiley &amp; Sons, New York.",
+    "scores": {
+     "Année": 2013
+    }
+   },
+   {
+    "id": 26,
+    "label": "Elgamal et al. 2022",
+    "x": -0.0495,
+    "y": -0.0557,
+    "cluster": 3,
+    "weights": {
+     "Citations dans l’étude": 5,
+     "Liens": 11
+    },
+    "description": "<b>Elgamal et al. 2022</b><br>Elgamal, A.A., Halawa, T., Safwat, H., 2022. Three dimensional CFD simulation model with experimental validation of silica gel–water pair adsorption cooling bed. WSEAS Transactions on Power Systems 17, 391–401.",
+    "scores": {
+     "Année": 2022
+    }
+   },
+   {
+    "id": 27,
+    "label": "El-Ghetany et al. 2023",
+    "x": 0.0153,
+    "y": -0.1509,
+    "cluster": 3,
+    "weights": {
+     "Citations dans l’étude": 2,
+     "Liens": 1
+    },
+    "description": "<b>El-Ghetany et al. 2023</b><br>El-Ghetany, H.H., Omara, M.A., Abdelhady, R.G., Abdelaziz, G.B., 2023. Design of silica gel/water adsorption chiller powered by solar energy for air conditioning applications. Journal of Energy Storage 63, 107055.",
+    "scores": {
+     "Année": 2023
+    }
+   },
+   {
+    "id": 28,
+    "label": "Elenbaas 1942",
+    "x": -0.3883,
+    "y": -0.9107,
+    "cluster": 5,
+    "weights": {
+     "Citations dans l’étude": 1,
+     "Liens": 0
+    },
+    "description": "<b>Elenbaas 1942</b><br>Elenbaas, W., 1942. Heat dissipation of parallel plates by free convection. Physica 9, 1–28.",
+    "scores": {
+     "Année": 1942
+    }
+   },
+   {
+    "id": 29,
+    "label": "Epstein et al. 1995",
+    "x": 0.4209,
+    "y": 0.8249,
+    "cluster": 4,
+    "weights": {
+     "Citations dans l’étude": 1,
+     "Liens": 0
+    },
+    "description": "<b>Epstein et al. 1995</b><br>Epstein, R.I., Buchwald, M.I., Edwards, B.C., Gosnell, T.R., Mungan, C.E., 1995. Observation of laser-induced fluorescent cooling of a solid. Nature 377, 500–503.",
+    "scores": {
+     "Année": 1995
+    }
+   },
+   {
+    "id": 30,
+    "label": "Errougani 2007",
+    "x": 0.0205,
+    "y": -0.0335,
+    "cluster": 2,
+    "weights": {
+     "Citations dans l’étude": 5,
+     "Liens": 10
+    },
+    "description": "<b>Errougani 2007</b><br>Errougani, A., 2007. Fabrication et expérimentation d’un réfrigérateur solaire à adsorption utilisant le couple charbon actif – méthanol dans le site de Rabat (Thèse de doctorat d’État). Université Mohammed V, Rabat, Maroc.",
+    "scores": {
+     "Année": 2007
+    }
+   },
+   {
+    "id": 31,
+    "label": "FAO 2019",
+    "x": 0.1572,
+    "y": -0.1557,
+    "cluster": 7,
+    "weights": {
+     "Citations dans l’étude": 1,
+     "Liens": 1
+    },
+    "description": "<b>FAO 2019</b><br>FAO, 2019. The State of Food and Agriculture 2019: Moving Forward on Food Loss and Waste Reduction. Food and Agriculture Organization of the United Nations, Rome.",
+    "scores": {
+     "Année": 2019
+    }
+   },
+   {
+    "id": 32,
+    "label": "Go Africa Online 2026",
+    "x": 0.0857,
+    "y": -0.1095,
+    "cluster": 7,
+    "weights": {
+     "Citations dans l’étude": 2,
+     "Liens": 4
+    },
+    "description": "<b>Go Africa Online 2026</b><br>Go Africa Online, 2026. Annuaire professionnel des énergies renouvelables au Cameroun (Afrique Énergies Nouvelles, ARIC SA). www.goafricaonline.com/cm, consulté en mai 2026.",
+    "scores": {
+     "Année": 2026
+    }
+   },
+   {
+    "id": 33,
+    "label": "Guene et al. 2023",
+    "x": 0.0041,
+    "y": -0.0856,
+    "cluster": 2,
+    "weights": {
+     "Citations dans l’étude": 4,
+     "Liens": 7
+    },
+    "description": "<b>Guene et al. 2023</b><br>Guene, Z., Tubreoumya, G.C., Tiendrebeogo, E.S., Bailou, O., Haro, K., Ouarama, I., Compaore, A., Dissa, A.O., 2023. Study of the performance of a solar refrigerator using a silica gel-water combination. Current Journal of Applied Science and Technology 42 (33), 12–20. https://doi.org/10.9734/cjast/2023/v42i334222",
+    "scores": {
+     "Année": 2023
+    },
+    "url": "https://doi.org/10.9734/cjast/2023/v42i334222"
+   },
+   {
+    "id": 34,
+    "label": "Hadj Ammar et al. 2017",
+    "x": -0.0268,
+    "y": -0.0414,
+    "cluster": 2,
+    "weights": {
+     "Citations dans l’étude": 6,
+     "Liens": 19
+    },
+    "description": "<b>Hadj Ammar et al. 2017</b><br>Hadj Ammar, M.A., Benhaoua, B., Bouras, F., 2017. Thermodynamic analysis and performance of an adsorption refrigeration system driven by solar collector. Applied Thermal Engineering 112, 1289–1296.",
+    "scores": {
+     "Année": 2017
+    }
+   },
+   {
+    "id": 35,
+    "label": "Hassan & Mohamad 2012",
+    "x": -0.0227,
+    "y": -0.1216,
+    "cluster": 4,
+    "weights": {
+     "Citations dans l’étude": 2,
+     "Liens": 3
+    },
+    "description": "<b>Hassan &amp; Mohamad 2012</b><br>Hassan, H.Z., Mohamad, A.A., 2012. A review on solar cold production through absorption technology. Renewable and Sustainable Energy Reviews 16, 5331–5348.",
+    "scores": {
+     "Année": 2012
+    }
+   },
+   {
+    "id": 36,
+    "label": "Herold et al. 2016",
+    "x": -0.1484,
+    "y": -0.0275,
+    "cluster": 4,
+    "weights": {
+     "Citations dans l’étude": 1,
+     "Liens": 1
+    },
+    "description": "<b>Herold et al. 2016</b><br>Herold, K.E., Radermacher, R., Klein, S.A., 2016. Absorption Chillers and Heat Pumps, 2e éd. CRC Press, Boca Raton.",
+    "scores": {
+     "Année": 2016
+    }
+   },
+   {
+    "id": 37,
+    "label": "Hildbrand et al. 2004",
+    "x": 0.013,
+    "y": -0.0711,
+    "cluster": 2,
+    "weights": {
+     "Citations dans l’étude": 4,
+     "Liens": 9
+    },
+    "description": "<b>Hildbrand et al. 2004</b><br>Hildbrand, C., Dind, P., Pons, M., Buchter, F., 2004. A new solar powered adsorption refrigerator with high performance. Solar Energy 77, 311–318.",
+    "scores": {
+     "Année": 2004
+    }
+   },
+   {
+    "id": 38,
+    "label": "Hilpert 1933",
+    "x": 0.3596,
+    "y": -0.9277,
+    "cluster": 5,
+    "weights": {
+     "Citations dans l’étude": 1,
+     "Liens": 0
+    },
+    "description": "<b>Hilpert 1933</b><br>Hilpert, R., 1933. Wärmeabgabe von geheizten Drähten und Rohren im Luftstrom. Forschung auf dem Gebiete des Ingenieurwesens 4, 215–224.",
+    "scores": {
+     "Année": 1933
+    }
+   },
+   {
+    "id": 39,
+    "label": "Hollands et al. 1976",
+    "x": -0.0806,
+    "y": -0.0934,
+    "cluster": 5,
+    "weights": {
+     "Citations dans l’étude": 2,
+     "Liens": 3
+    },
+    "description": "<b>Hollands et al. 1976</b><br>Hollands, K.G.T., Unny, T.E., Raithby, G.D., Konicek, L., 1976. Free convective heat transfer across inclined air layers. Journal of Heat Transfer 98, 189–193.",
+    "scores": {
+     "Année": 1976
+    }
+   },
+   {
+    "id": 40,
+    "label": "Hottel 1976",
+    "x": -0.0353,
+    "y": -0.2049,
+    "cluster": 5,
+    "weights": {
+     "Citations dans l’étude": 1,
+     "Liens": 1
+    },
+    "description": "<b>Hottel 1976</b><br>Hottel, H.C., 1976. A simple model for estimating the transmittance of direct solar radiation through clear atmospheres. Solar Energy 18, 129–134.",
+    "scores": {
+     "Année": 1976
+    }
+   },
+   {
+    "id": 41,
+    "label": "Huber et al. 2009",
+    "x": -0.97,
+    "y": 0.1685,
+    "cluster": 5,
+    "weights": {
+     "Citations dans l’étude": 1,
+     "Liens": 1
+    },
+    "description": "<b>Huber et al. 2009</b><br>Huber, M.L., Perkins, R.A., Laesecke, A., Friend, D.G., Sengers, J.V., Assael, M.J., Metaxa, I.N., Vogel, E., Mareš, R., Miyagawa, K., 2009. New international formulation for the viscosity of H2O. Journal of Physical and Chemical Reference Data 38, 101–125.",
+    "scores": {
+     "Année": 2009
+    }
+   },
+   {
+    "id": 42,
+    "label": "IEA 2025",
+    "x": 0.0304,
+    "y": 0.1177,
+    "cluster": 7,
+    "weights": {
+     "Citations dans l’étude": 1,
+     "Liens": 1
+    },
+    "description": "<b>IEA 2025</b><br>IEA, 2025. Global Energy Review 2025. International Energy Agency, Paris.",
+    "scores": {
+     "Année": 2025
+    }
+   },
+   {
+    "id": 43,
+    "label": "IIF 2019",
+    "x": 0.0504,
+    "y": -0.0955,
+    "cluster": 7,
+    "weights": {
+     "Citations dans l’étude": 2,
+     "Liens": 6
+    },
+    "description": "<b>IIF 2019</b><br>IIF (Institut International du Froid), 2019. The Role of Refrigeration in the Global Economy, 38e note d’information sur les technologies du froid. IIF/IIR, Paris.",
+    "scores": {
+     "Année": 2019
+    }
+   },
+   {
+    "id": 44,
+    "label": "Iloeje et al. 1995",
+    "x": -0.015,
+    "y": -0.0257,
+    "cluster": 2,
+    "weights": {
+     "Citations dans l’étude": 5,
+     "Liens": 8
+    },
+    "description": "<b>Iloeje et al. 1995</b><br>Iloeje, O.C., Ndili, A.N., Enibe, S.O., 1995. Computer simulation of a CaCl₂ solid-adsorption solar refrigerator. Energy 20, 1141–1151.",
+    "scores": {
+     "Année": 1995
+    }
+   },
+   {
+    "id": 45,
+    "label": "IPCC 2021",
+    "x": 0.0166,
+    "y": 0.0525,
+    "cluster": 7,
+    "weights": {
+     "Citations dans l’étude": 2,
+     "Liens": 2
+    },
+    "description": "<b>IPCC 2021</b><br>IPCC, 2021. Climate Change 2021: The Physical Science Basis. Contribution of Working Group I to the Sixth Assessment Report of the Intergovernmental Panel on Climate Change. Cambridge University Press, Cambridge.",
+    "scores": {
+     "Année": 2021
+    }
+   },
+   {
+    "id": 46,
+    "label": "Kalogirou 2014",
+    "x": -0.01,
+    "y": -0.1111,
+    "cluster": 7,
+    "weights": {
+     "Citations dans l’étude": 10,
+     "Liens": 6
+    },
+    "description": "<b>Kalogirou 2014</b><br>Kalogirou, S.A., 2014. Solar Energy Engineering: Processes and Systems, 2e éd. Academic Press / Elsevier, London.",
+    "scores": {
+     "Année": 2014
+    }
+   },
+   {
+    "id": 47,
+    "label": "Kaushik et al. 2024",
+    "x": -0.0134,
+    "y": -0.0396,
+    "cluster": 4,
+    "weights": {
+     "Citations dans l’étude": 41,
+     "Liens": 22
+    },
+    "description": "<b>Kaushik et al. 2024</b><br>Kaushik, S.C., Tyagi, S.K., Baiju, V., Jain, S., 2024. Solar Cooling: Basics and Advances. Capital Publishing Company / Springer Nature, New Delhi.",
+    "scores": {
+     "Année": 2024
+    }
+   },
+   {
+    "id": 48,
+    "label": "Kemajou 2002",
+    "x": 0.7764,
+    "y": 0.4243,
+    "cluster": 6,
+    "weights": {
+     "Citations dans l’étude": 1,
+     "Liens": 1
+    },
+    "description": "<b>Kemajou 2002</b><br>Kemajou, A., 2002. Les systèmes de ventilation et climatisation, les problèmes habituellement observés et solutions techniques : études de cas. IEPF, Québec, Canada.",
+    "scores": {
+     "Année": 2002
+    }
+   },
+   {
+    "id": 49,
+    "label": "Kemajou et al. 2012",
+    "x": 0.7862,
+    "y": 0.4034,
+    "cluster": 6,
+    "weights": {
+     "Citations dans l’étude": 1,
+     "Liens": 1
+    },
+    "description": "<b>Kemajou et al. 2012</b><br>Kemajou, A., Tseuyep, A., Egbewatt, N.E., 2012. Le confort thermique en climat tropical humide : vers un réaménagement des normes ergonomiques. Revue des Énergies Renouvelables 15, 427–438.",
+    "scores": {
+     "Année": 2012
+    }
+   },
+   {
+    "id": 50,
+    "label": "Konfe 2017",
+    "x": -0.0267,
+    "y": -0.0672,
+    "cluster": 2,
+    "weights": {
+     "Citations dans l’étude": 81,
+     "Liens": 36
+    },
+    "description": "<b>Konfe 2017</b><br>Konfe, A., 2017. Étude thermique et conception d’un réfrigérateur solaire à adsorption (Thèse de doctorat). Université Ouaga I Pr Joseph Ki-Zerbo, Ouagadougou, Burkina Faso.",
+    "scores": {
+     "Année": 2017
+    }
+   },
+   {
+    "id": 51,
+    "label": "Kurniawan et al. 2018",
+    "x": -0.0618,
+    "y": -0.038,
+    "cluster": 3,
+    "weights": {
+     "Citations dans l’étude": 2,
+     "Liens": 9
+    },
+    "description": "<b>Kurniawan et al. 2018</b><br>Kurniawan, A., Nasruddin, Rachmat, A., 2018. CFD simulation of silica gel as an adsorbent on finned tube adsorbent bed. E3S Web of Conferences 67, 01014.",
+    "scores": {
+     "Année": 2018
+    }
+   },
+   {
+    "id": 52,
+    "label": "Langmuir 1918",
+    "x": -0.0402,
+    "y": 0.0259,
+    "cluster": 4,
+    "weights": {
+     "Citations dans l’étude": 1,
+     "Liens": 2
+    },
+    "description": "<b>Langmuir 1918</b><br>Langmuir, I., 1918. The adsorption of gases on plane surfaces of glass, mica and platinum. Journal of the American Chemical Society 40 (9), 1361–1403. https://doi.org/10.1021/ja02242a004",
+    "scores": {
+     "Année": 1918
+    },
+    "url": "https://doi.org/10.1021/ja02242a004"
+   },
+   {
+    "id": 53,
+    "label": "Lemmini & Errougani 2005",
+    "x": 0.0756,
+    "y": -0.0295,
+    "cluster": 2,
+    "weights": {
+     "Citations dans l’étude": 2,
+     "Liens": 3
+    },
+    "description": "<b>Lemmini &amp; Errougani 2005</b><br>Lemmini, F., Errougani, A., 2005. Building and experimentation of a solar powered adsorption refrigerator. Renewable Energy 30, 1989–2003.",
+    "scores": {
+     "Année": 2005
+    }
+   },
+   {
+    "id": 54,
+    "label": "Li & Wang 2003",
+    "x": -0.102,
+    "y": -0.0289,
+    "cluster": 2,
+    "weights": {
+     "Citations dans l’étude": 1,
+     "Liens": 4
+    },
+    "description": "<b>Li &amp; Wang 2003</b><br>Li, M., Wang, R.Z., 2003. Heat and mass transfer in a flat plate solar solid adsorption refrigeration ice maker. Renewable Energy 28, 613–622.",
+    "scores": {
+     "Année": 2003
+    }
+   },
+   {
+    "id": 55,
+    "label": "Liu et al. 2021",
+    "x": -0.0225,
+    "y": 0.9097,
+    "cluster": 2,
+    "weights": {
+     "Citations dans l’étude": 1,
+     "Liens": 4
+    },
+    "description": "<b>Liu et al. 2021</b><br>Liu, Y.M., Yuan, Z.X., Wen, X., Du, C.X., 2021. Evaluation on performance of solar adsorption cooling of silica gel and SAPO-34 zeolite. Applied Thermal Engineering 182, 116019. https://doi.org/10.1016/j.applthermaleng.2020.116019",
+    "scores": {
+     "Année": 2021
+    },
+    "url": "https://doi.org/10.1016/j.applthermaleng.2020.116019"
+   },
+   {
+    "id": 56,
+    "label": "Lu et al. 2007",
+    "x": -0.0008,
+    "y": 0.0162,
+    "cluster": 2,
+    "weights": {
+     "Citations dans l’étude": 2,
+     "Liens": 2
+    },
+    "description": "<b>Lu et al. 2007</b><br>Lu, Z.S., Wang, R.Z., Li, T.X., Wang, L.W., Chen, C.J., 2007. Experimental investigation of a novel multifunction heat pipe solid sorption ice-maker for fishing boats using CaCl₂/activated carbon compound–ammonia. International Journal of Refrigeration 30, 76–85.",
+    "scores": {
+     "Année": 2007
+    }
+   },
+   {
+    "id": 57,
+    "label": "Mayboudi 2020",
+    "x": -0.0567,
+    "y": -0.0732,
+    "cluster": 3,
+    "weights": {
+     "Citations dans l’étude": 2,
+     "Liens": 5
+    },
+    "description": "<b>Mayboudi 2020</b><br>Mayboudi, L.S., 2020. COMSOL Heat Transfer Models. Mercury Learning and Information, Dulles.",
+    "scores": {
+     "Année": 2020
+    }
+   },
+   {
+    "id": 58,
+    "label": "Mboumboue et al. 2026",
+    "x": 0.0277,
+    "y": -0.0584,
+    "cluster": 6,
+    "weights": {
+     "Citations dans l’étude": 2,
+     "Liens": 5
+    },
+    "description": "<b>Mboumboue et al. 2026</b><br>Mboumboue, E., Ondoua Belibi, C., Kwefeu Mbakop, F., Goron, D., Wati, E., Chedop, A., Bidias, J.B., Moungnutou Mfetoum, I., 2026. Enhancing thermal comfort in humid tropical buildings using solar absorption refrigeration systems: case study of Ebolowa, South-Cameroon. International Journal of Sustainable Engineering Frontiers 1, 81–104.",
+    "scores": {
+     "Année": 2026
+    }
+   },
+   {
+    "id": 59,
+    "label": "McAdams 1954",
+    "x": 0.5667,
+    "y": -0.7994,
+    "cluster": 5,
+    "weights": {
+     "Citations dans l’étude": 1,
+     "Liens": 0
+    },
+    "description": "<b>McAdams 1954</b><br>McAdams, W.H., 1954. Heat Transmission, 3e éd. McGraw-Hill, New York.",
+    "scores": {
+     "Année": 1954
+    }
+   },
+   {
+    "id": 60,
+    "label": "MINEE 2024",
+    "x": 0.0788,
+    "y": -0.1223,
+    "cluster": 7,
+    "weights": {
+     "Citations dans l’étude": 2,
+     "Liens": 4
+    },
+    "description": "<b>MINEE 2024</b><br>MINEE (Ministère de l’Eau et de l’Énergie), 2024. Discours d’ouverture du Forum sur la vulgarisation des énergies renouvelables, Yaoundé, 3 mai 2024.",
+    "scores": {
+     "Année": 2024
+    }
+   },
+   {
+    "id": 61,
+    "label": "Modi & Pandya 2022",
+    "x": -0.0466,
+    "y": 0.9251,
+    "cluster": 2,
+    "weights": {
+     "Citations dans l’étude": 1,
+     "Liens": 4
+    },
+    "description": "<b>Modi &amp; Pandya 2022</b><br>Modi, N., Pandya, B., 2022. Integration of evacuated solar collectors with an adsorptive ice maker for hot climate region. Energy and Built Environment 3, 181–189. https://doi.org/10.1016/j.enbenv.2021.01.001",
+    "scores": {
+     "Année": 2022
+    },
+    "url": "https://doi.org/10.1016/j.enbenv.2021.01.001"
+   },
+   {
+    "id": 62,
+    "label": "Mohammed et al. 2019",
+    "x": -0.0607,
+    "y": -0.053,
+    "cluster": 3,
+    "weights": {
+     "Citations dans l’étude": 2,
+     "Liens": 9
+    },
+    "description": "<b>Mohammed et al. 2019</b><br>Mohammed, R.H., Mesalhy, O., Elsayed, M.L., Chow, L.C., 2019. Performance enhancement of adsorption beds with silica-gel particles packed in aluminum foams. International Journal of Refrigeration 104, 201–212. https://doi.org/10.1016/j.ijrefrig.2019.03.013",
+    "scores": {
+     "Année": 2019
+    },
+    "url": "https://doi.org/10.1016/j.ijrefrig.2019.03.013"
+   },
+   {
+    "id": 63,
+    "label": "NASA 2026",
+    "x": -0.0581,
+    "y": -0.1982,
+    "cluster": 7,
+    "weights": {
+     "Citations dans l’étude": 2,
+     "Liens": 1
+    },
+    "description": "<b>NASA 2026</b><br>NASA, 2026. Prediction Of Worldwide Energy Resources (POWER) Project. NASA Langley Research Center, Hampton. https://power.larc.nasa.gov (consulté en 2026).",
+    "scores": {
+     "Année": 2026
+    },
+    "url": "https://power.larc.nasa.gov"
+   },
+   {
+    "id": 64,
+    "label": "Ndamé Ngangué et al. 2023",
+    "x": 0.054,
+    "y": -0.148,
+    "cluster": 6,
+    "weights": {
+     "Citations dans l’étude": 2,
+     "Liens": 2
+    },
+    "description": "<b>Ndamé Ngangué et al. 2023</b><br>Ndamé Ngangué, M., Nguefack Lekané, N., Njock, J.P., Sosso, O.T., Stouffs, P., 2023. Working fluid selection for a high efficiency integrated power/cooling system combining an organic Rankine cycle and vapor compression-absorption cycles. Energy 277, 127709. https://doi.org/10.1016/j.energy.2023.127709",
+    "scores": {
+     "Année": 2023
+    },
+    "url": "https://doi.org/10.1016/j.energy.2023.127709"
+   },
+   {
+    "id": 65,
+    "label": "Nematchoua et al. 2019",
+    "x": 0.0256,
+    "y": -0.1799,
+    "cluster": 6,
+    "weights": {
+     "Citations dans l’étude": 2,
+     "Liens": 2
+    },
+    "description": "<b>Nematchoua et al. 2019</b><br>Nematchoua, M.K., Ricciardi, P., Orosa, J.A., Asadi, S., Choudhary, R., 2019. Influence of indoor environmental quality on the self-estimated performance of office workers in the tropical wet and hot climate of Cameroon. Journal of Building Engineering 21, 141–148.",
+    "scores": {
+     "Année": 2019
+    }
+   },
+   {
+    "id": 66,
+    "label": "Ngueche Chedop et al. 2014",
+    "x": -0.7185,
+    "y": 0.6658,
+    "cluster": 6,
+    "weights": {
+     "Citations dans l’étude": 1,
+     "Liens": 0
+    },
+    "description": "<b>Ngueche Chedop et al. 2014</b><br>Ngueche Chedop, A.N., Djongyang, N., Zaatri, A., 2014. Modelling of the performance of a solar electric-vapor compression refrigeration system in dry tropical regions. International Journal of Science and Research 3, 1066–1076.",
+    "scores": {
+     "Année": 2014
+    }
+   },
+   {
+    "id": 67,
+    "label": "Ngueche Chedop et al. 2018",
+    "x": -0.0157,
+    "y": -0.0667,
+    "cluster": 6,
+    "weights": {
+     "Citations dans l’étude": 15,
+     "Liens": 17
+    },
+    "description": "<b>Ngueche Chedop et al. 2018</b><br>Ngueche Chedop, A.N., Djongyang, N., Zaatri, A., 2018. Conception et réalisation d’un réfrigérateur solaire à adsorption destiné à la conservation des vaccins dans les zones soudano-sahéliennes du Cameroun. Sciences &amp; Technologie A 48, 9–17.",
+    "scores": {
+     "Année": 2018
+    }
+   },
+   {
+    "id": 68,
+    "label": "Njock et al. 2022",
+    "x": 0.0158,
+    "y": -0.1291,
+    "cluster": 6,
+    "weights": {
+     "Citations dans l’étude": 8,
+     "Liens": 6
+    },
+    "description": "<b>Njock et al. 2022</b><br>Njock, J.P., Sosso, O.T., Stouffs, P., Nzengwa, R., 2022. A comparative energy analysis of idealized cycles using an ammonia-water mixture for combined power/cooling. Energy 261, 125184.",
+    "scores": {
+     "Année": 2022
+    }
+   },
+   {
+    "id": 69,
+    "label": "Pan et al. 2023",
+    "x": -0.016,
+    "y": 0.9372,
+    "cluster": 2,
+    "weights": {
+     "Citations dans l’étude": 1,
+     "Liens": 4
+    },
+    "description": "<b>Pan et al. 2023</b><br>Pan, Q.W., Liu, L., Wang, B., Xu, J., Ge, T.S., 2023. Design and experimental study on a small-scale silica gel/water adsorption chiller with heat and mass recovery scheme for solar energy use. Solar Energy 252, 91–100. https://doi.org/10.1016/j.solener.2023.01.052",
+    "scores": {
+     "Année": 2023
+    },
+    "url": "https://doi.org/10.1016/j.solener.2023.01.052"
+   },
+   {
+    "id": 70,
+    "label": "Pons & Guilleminot 1986",
+    "x": 0.0435,
+    "y": -0.0279,
+    "cluster": 2,
+    "weights": {
+     "Citations dans l’étude": 3,
+     "Liens": 3
+    },
+    "description": "<b>Pons &amp; Guilleminot 1986</b><br>Pons, M., Guilleminot, J.J., 1986. Design of an experimental solar-powered, solid-adsorption ice-maker. ASME Journal of Solar Energy Engineering 108, 332–337.",
+    "scores": {
+     "Année": 1986
+    }
+   },
+   {
+    "id": 71,
+    "label": "Rouag 2017",
+    "x": 0.0041,
+    "y": -0.048,
+    "cluster": 3,
+    "weights": {
+     "Citations dans l’étude": 7,
+     "Liens": 11
+    },
+    "description": "<b>Rouag 2017</b><br>Rouag, A., 2017. Contribution à l’étude du transfert thermique dans les échangeurs de chaleur des machines frigorifiques à adsorption (Thèse de doctorat). Université Mohamed Khider Biskra, Algérie.",
+    "scores": {
+     "Année": 2017
+    }
+   },
+   {
+    "id": 72,
+    "label": "Saha et al. 2009",
+    "x": 0.0439,
+    "y": 0.0189,
+    "cluster": 3,
+    "weights": {
+     "Citations dans l’étude": 1,
+     "Liens": 1
+    },
+    "description": "<b>Saha et al. 2009</b><br>Saha, B.B., Chakraborty, A., Koyama, S., Aristov, Y.I., 2009. A new generation cooling device employing CaCl₂-in-silica gel–water system. International Journal of Heat and Mass Transfer 52, 516–524.",
+    "scores": {
+     "Année": 2009
+    }
+   },
+   {
+    "id": 73,
+    "label": "Saha et al. 2003",
+    "x": -0.004,
+    "y": -0.021,
+    "cluster": 3,
+    "weights": {
+     "Citations dans l’étude": 2,
+     "Liens": 10
+    },
+    "description": "<b>Saha et al. 2003</b><br>Saha, B.B., Koyama, S., Kashiwagi, T., Akisawa, A., Ng, K.C., Chua, H.T., 2003. Waste heat driven dual-mode, multi-stage, multi-bed regenerative adsorption system. International Journal of Refrigeration 26, 749–757.",
+    "scores": {
+     "Année": 2003
+    }
+   },
+   {
+    "id": 74,
+    "label": "Sakoda & Suzuki 1984",
+    "x": -0.109,
+    "y": -0.0542,
+    "cluster": 2,
+    "weights": {
+     "Citations dans l’étude": 2,
+     "Liens": 4
+    },
+    "description": "<b>Sakoda &amp; Suzuki 1984</b><br>Sakoda, A., Suzuki, M., 1984. Fundamental study on solar powered adsorption cooling system. Journal of Chemical Engineering of Japan 17, 52–57.",
+    "scores": {
+     "Année": 1984
+    }
+   },
+   {
+    "id": 75,
+    "label": "Salhi et al. 2020",
+    "x": 0.077,
+    "y": -0.0547,
+    "cluster": 4,
+    "weights": {
+     "Citations dans l’étude": 2,
+     "Liens": 3
+    },
+    "description": "<b>Salhi et al. 2020</b><br>Salhi, K., Ramadan, K.M., Moundji Hadjiat, M., Hamidat, A., 2020. Energetic and exergetic performance of solar-assisted direct expansion air-conditioning system with low-GWP refrigerants in different climate locations. Arabian Journal for Science and Engineering 45, 5385–5398.",
+    "scores": {
+     "Année": 2020
+    }
+   },
+   {
+    "id": 76,
+    "label": "Sandong Omgba et al. 2023",
+    "x": 0.0221,
+    "y": -0.0895,
+    "cluster": 6,
+    "weights": {
+     "Citations dans l’étude": 13,
+     "Liens": 15
+    },
+    "description": "<b>Sandong Omgba et al. 2023</b><br>Sandong Omgba, B., Lontsi, F., Ndame, M.K., Sosso Mayi, T.O., Ndoh Mbue, I., 2023. Development and energy analysis of a solar-assisted air conditioning system for energy saving. Energy Conversion and Management: X 19, 100390.",
+    "scores": {
+     "Année": 2023
+    }
+   },
+   {
+    "id": 77,
+    "label": "Sarbu & Sebarchievici 2017",
+    "x": -0.0091,
+    "y": -0.0738,
+    "cluster": 4,
+    "weights": {
+     "Citations dans l’étude": 13,
+     "Liens": 10
+    },
+    "description": "<b>Sarbu &amp; Sebarchievici 2017</b><br>Sarbu, I., Sebarchievici, C., 2017. Solar Heating and Cooling Systems: Fundamentals, Experiments and Applications. Academic Press / Elsevier, London.",
+    "scores": {
+     "Année": 2017
+    }
+   },
+   {
+    "id": 78,
+    "label": "Simo s.d.",
+    "x": 0.7281,
+    "y": 0.5912,
+    "cluster": 5,
+    "weights": {
+     "Citations dans l’étude": 1,
+     "Liens": 0
+    },
+    "description": "<b>Simo s.d.</b><br>Simo, E., s.d. Transferts thermiques, PHYS 326 (Support de cours, Licence 3). Département de Physique, Faculté des Sciences, Université de Yaoundé I, Cameroun."
+   },
+   {
+    "id": 79,
+    "label": "Smith et al. 2012",
+    "x": 0.9154,
+    "y": -0.3092,
+    "cluster": 4,
+    "weights": {
+     "Citations dans l’étude": 1,
+     "Liens": 0
+    },
+    "description": "<b>Smith et al. 2012</b><br>Smith, A., Bahl, C.R.H., Bjørk, R., Engelbrecht, K., Nielsen, K.K., Pryds, N., 2012. Materials challenges for high performance magnetocaloric refrigeration devices. Advanced Energy Materials 2, 1288–1318.",
+    "scores": {
+     "Année": 2012
+    }
+   },
+   {
+    "id": 80,
+    "label": "Sosso Mayi et al. 2020",
+    "x": 0.0047,
+    "y": -0.1647,
+    "cluster": 6,
+    "weights": {
+     "Citations dans l’étude": 3,
+     "Liens": 4
+    },
+    "description": "<b>Sosso Mayi et al. 2020</b><br>Sosso Mayi, T.O., Njock, J.P., Ndame, M.K., 2020. Feasibility study of a climatic well in the tropical region: case of Douala-Cameroon. International Journal of Energy for a Clean Environment 21, 283–315.",
+    "scores": {
+     "Année": 2020
+    }
+   },
+   {
+    "id": 81,
+    "label": "Souissi et al. 2019a",
+    "x": -0.0343,
+    "y": -0.0593,
+    "cluster": 2,
+    "weights": {
+     "Citations dans l’étude": 37,
+     "Liens": 27
+    },
+    "description": "<b>Souissi et al. 2019a</b><br>Souissi, M., Guidara, Z., Maalej, A., 2019a. Numerical simulation and experimental investigation on a solar refrigerator with intermittent adsorption cycle. Solar Energy 180, 277–292.",
+    "scores": {
+     "Année": 2019
+    }
+   },
+   {
+    "id": 82,
+    "label": "Souissi et al. 2019b",
+    "x": -0.0205,
+    "y": -0.0736,
+    "cluster": 2,
+    "weights": {
+     "Citations dans l’étude": 23,
+     "Liens": 11
+    },
+    "description": "<b>Souissi et al. 2019b</b><br>Souissi, M., Guidara, Z., Maalej, A., 2019b. Experimental study on a new solar refrigerator with intermittent adsorption cycle. Energy for Sustainable Development 49, 89–99.",
+    "scores": {
+     "Année": 2019
+    }
+   },
+   {
+    "id": 83,
+    "label": "Sun et al. 2002",
+    "x": -0.0219,
+    "y": -0.0181,
+    "cluster": 4,
+    "weights": {
+     "Citations dans l’étude": 7,
+     "Liens": 4
+    },
+    "description": "<b>Sun et al. 2002</b><br>Sun, L., Meunier, F., Mishchenko, F., 2002. L’adsorption physique des gaz. Techniques de l’Ingénieur, J 2 730.",
+    "scores": {
+     "Année": 2002
+    }
+   },
+   {
+    "id": 84,
+    "label": "Swinbank 1963",
+    "x": -0.0969,
+    "y": -0.1155,
+    "cluster": 5,
+    "weights": {
+     "Citations dans l’étude": 3,
+     "Liens": 1
+    },
+    "description": "<b>Swinbank 1963</b><br>Swinbank, W.C., 1963. Long-wave radiation from clear skies. Quarterly Journal of the Royal Meteorological Society 89, 339–348.",
+    "scores": {
+     "Année": 1963
+    }
+   },
+   {
+    "id": 85,
+    "label": "Tchinda 2018",
+    "x": -0.0359,
+    "y": -0.0295,
+    "cluster": 5,
+    "weights": {
+     "Citations dans l’étude": 3,
+     "Liens": 4
+    },
+    "description": "<b>Tchinda 2018</b><br>Tchinda, R., 2018. Modélisation et étude comparative des capteurs solaires plans et à tubes dans les régions soudano-sahéliennes du Cameroun. Sciences &amp; Technologie A.",
+    "scores": {
+     "Année": 2018
+    }
+   },
+   {
+    "id": 86,
+    "label": "Trombe & Foëx 1956",
+    "x": 0.0393,
+    "y": -0.009,
+    "cluster": 4,
+    "weights": {
+     "Citations dans l’étude": 2,
+     "Liens": 2
+    },
+    "description": "<b>Trombe &amp; Foëx 1956</b><br>Trombe, F., Foëx, M., 1956. Sur la production de froid à l’aide du rayonnement solaire. Comptes Rendus Hebdomadaires de l’Académie des Sciences 242, 1037–1040.",
+    "scores": {
+     "Année": 1956
+    }
+   },
+   {
+    "id": 87,
+    "label": "Wagner & Pruß 1993",
+    "x": -0.9606,
+    "y": 0.1473,
+    "cluster": 5,
+    "weights": {
+     "Citations dans l’étude": 1,
+     "Liens": 1
+    },
+    "description": "<b>Wagner &amp; Pruß 1993</b><br>Wagner, W., Pruß, A., 1993. International equations for the saturation properties of ordinary water substance, revised according to the International Temperature Scale of 1990. Journal of Physical and Chemical Reference Data 22, 783–787.",
+    "scores": {
+     "Année": 1993
+    }
+   },
+   {
+    "id": 88,
+    "label": "Wang & Oliveira 2006",
+    "x": -0.0523,
+    "y": -1.0,
+    "cluster": 4,
+    "weights": {
+     "Citations dans l’étude": 2,
+     "Liens": 0
+    },
+    "description": "<b>Wang &amp; Oliveira 2006</b><br>Wang, R.Z., Oliveira, R.G., 2006. Adsorption refrigeration — An efficient way to make good use of waste heat and solar energy. Progress in Energy and Combustion Science 32, 424–458.",
+    "scores": {
+     "Année": 2006
+    }
+   },
+   {
+    "id": 89,
+    "label": "Wang et al. 2014",
+    "x": -0.0061,
+    "y": -0.0484,
+    "cluster": 4,
+    "weights": {
+     "Citations dans l’étude": 76,
+     "Liens": 32
+    },
+    "description": "<b>Wang et al. 2014</b><br>Wang, R.Z., Wang, L.W., Wu, J.Y., 2014. Adsorption Refrigeration Technology: Theory and Application. John Wiley &amp; Sons Singapore, Singapore.",
+    "scores": {
+     "Année": 2014
+    }
+   },
+   {
+    "id": 90,
+    "label": "Wang et al. 2004",
+    "x": -0.0697,
+    "y": -0.0525,
+    "cluster": 3,
+    "weights": {
+     "Citations dans l’étude": 3,
+     "Liens": 12
+    },
+    "description": "<b>Wang et al. 2004</b><br>Wang, X., Chua, H.T., Ng, K.C., 2004. Simulation of the silica gel-water adsorption chillers. International Refrigeration and Air Conditioning Conference, Purdue University, West Lafayette, paper 663.",
+    "scores": {
+     "Année": 2004
+    }
+   },
+   {
+    "id": 91,
+    "label": "Watmuff et al. 1977",
+    "x": 0.9152,
+    "y": 0.2493,
+    "cluster": 5,
+    "weights": {
+     "Citations dans l’étude": 1,
+     "Liens": 0
+    },
+    "description": "<b>Watmuff et al. 1977</b><br>Watmuff, J.H., Charters, W.W.S., Proctor, D., 1977. Solar and wind induced external coefficients for solar collectors. Revue Internationale d’Héliotechnique 2, 56.",
+    "scores": {
+     "Année": 1977
+    }
+   },
+   {
+    "id": 92,
+    "label": "White 2012",
+    "x": -0.0555,
+    "y": -0.0315,
+    "cluster": 3,
+    "weights": {
+     "Citations dans l’étude": 2,
+     "Liens": 9
+    },
+    "description": "<b>White 2012</b><br>White, J., 2012. CFD simulation of silica gel and water adsorbent beds used in adsorption cooling system (Thèse de doctorat). University of Birmingham, Royaume-Uni.",
+    "scores": {
+     "Année": 2012
+    }
+   },
+   {
+    "id": 93,
+    "label": "Yaïci & Entchev 2019",
+    "x": -0.0476,
+    "y": -0.0465,
+    "cluster": 3,
+    "weights": {
+     "Citations dans l’étude": 5,
+     "Liens": 11
+    },
+    "description": "<b>Yaïci &amp; Entchev 2019</b><br>Yaïci, W., Entchev, E., 2019. Coupled unsteady computational fluid dynamics with heat and mass transfer analysis of a solar/heat-powered adsorption cooling system for use in buildings. International Journal of Heat and Mass Transfer 144, 118648.",
+    "scores": {
+     "Année": 2019
+    }
+   },
+   {
+    "id": 94,
+    "label": "Zalba et al. 2003",
+    "x": -0.0715,
+    "y": -0.1205,
+    "cluster": 4,
+    "weights": {
+     "Citations dans l’étude": 1,
+     "Liens": 2
+    },
+    "description": "<b>Zalba et al. 2003</b><br>Zalba, B., Marín, J.M., Cabeza, L.F., Mehling, H., 2003. Review on thermal energy storage with phase change: materials, heat transfer analysis and applications. Applied Thermal Engineering 23, 251–283.",
+    "scores": {
+     "Année": 2003
+    }
+   },
+   {
+    "id": 95,
+    "label": "Cette étude (2026)",
+    "x": 0.0192,
+    "y": -0.0574,
+    "cluster": 1,
+    "weights": {
+     "Citations dans l’étude": 1,
+     "Liens": 9
+    },
+    "description": "<b>Cette étude (2026)</b><br>CHEYDJOU FOSSO J., 2026. Réfrigérateur solaire à adsorption gel de silice/eau : étude expérimentale et simulation sous COMSOL Multiphysics. Étude complète, 196 pages.",
+    "scores": {
+     "Année": 2026
+    },
+    "url": "https://mecatronlab.blogspot.com/2026/12/refrigerateur-solaire-adsorption-letude.html"
+   }
+  ],
+  "links": [
+   {
+    "source_id": 42,
+    "target_id": 45,
+    "strength": 1
+   },
+   {
+    "source_id": 35,
+    "target_id": 46,
+    "strength": 1
+   },
+   {
+    "source_id": 3,
+    "target_id": 31,
+    "strength": 1
+   },
+   {
+    "source_id": 86,
+    "target_id": 89,
+    "strength": 2
+   },
+   {
+    "source_id": 50,
+    "target_id": 89,
+    "strength": 26
+   },
+   {
+    "source_id": 7,
+    "target_id": 50,
+    "strength": 4
+   },
+   {
+    "source_id": 7,
+    "target_id": 81,
+    "strength": 5
+   },
+   {
+    "source_id": 7,
+    "target_id": 82,
+    "strength": 3
+   },
+   {
+    "source_id": 50,
+    "target_id": 81,
+    "strength": 14
+   },
+   {
+    "source_id": 50,
+    "target_id": 82,
+    "strength": 7
+   },
+   {
+    "source_id": 81,
+    "target_id": 82,
+    "strength": 9
+   },
+   {
+    "source_id": 26,
+    "target_id": 50,
+    "strength": 2
+   },
+   {
+    "source_id": 26,
+    "target_id": 57,
+    "strength": 1
+   },
+   {
+    "source_id": 26,
+    "target_id": 81,
+    "strength": 2
+   },
+   {
+    "source_id": 26,
+    "target_id": 89,
+    "strength": 1
+   },
+   {
+    "source_id": 26,
+    "target_id": 93,
+    "strength": 4
+   },
+   {
+    "source_id": 50,
+    "target_id": 57,
+    "strength": 2
+   },
+   {
+    "source_id": 50,
+    "target_id": 93,
+    "strength": 2
+   },
+   {
+    "source_id": 57,
+    "target_id": 81,
+    "strength": 1
+   },
+   {
+    "source_id": 57,
+    "target_id": 89,
+    "strength": 1
+   },
+   {
+    "source_id": 57,
+    "target_id": 93,
+    "strength": 1
+   },
+   {
+    "source_id": 81,
+    "target_id": 89,
+    "strength": 6
+   },
+   {
+    "source_id": 81,
+    "target_id": 93,
+    "strength": 2
+   },
+   {
+    "source_id": 89,
+    "target_id": 93,
+    "strength": 1
+   },
+   {
+    "source_id": 7,
+    "target_id": 34,
+    "strength": 3
+   },
+   {
+    "source_id": 34,
+    "target_id": 81,
+    "strength": 3
+   },
+   {
+    "source_id": 34,
+    "target_id": 82,
+    "strength": 1
+   },
+   {
+    "source_id": 82,
+    "target_id": 89,
+    "strength": 1
+   },
+   {
+    "source_id": 43,
+    "target_id": 67,
+    "strength": 1
+   },
+   {
+    "source_id": 43,
+    "target_id": 76,
+    "strength": 2
+   },
+   {
+    "source_id": 43,
+    "target_id": 89,
+    "strength": 1
+   },
+   {
+    "source_id": 67,
+    "target_id": 76,
+    "strength": 3
+   },
+   {
+    "source_id": 67,
+    "target_id": 89,
+    "strength": 8
+   },
+   {
+    "source_id": 76,
+    "target_id": 89,
+    "strength": 4
+   },
+   {
+    "source_id": 20,
+    "target_id": 50,
+    "strength": 6
+   },
+   {
+    "source_id": 20,
+    "target_id": 94,
+    "strength": 1
+   },
+   {
+    "source_id": 50,
+    "target_id": 94,
+    "strength": 1
+   },
+   {
+    "source_id": 46,
+    "target_id": 76,
+    "strength": 2
+   },
+   {
+    "source_id": 46,
+    "target_id": 89,
+    "strength": 2
+   },
+   {
+    "source_id": 20,
+    "target_id": 46,
+    "strength": 3
+   },
+   {
+    "source_id": 6,
+    "target_id": 20,
+    "strength": 2
+   },
+   {
+    "source_id": 6,
+    "target_id": 50,
+    "strength": 3
+   },
+   {
+    "source_id": 20,
+    "target_id": 76,
+    "strength": 1
+   },
+   {
+    "source_id": 20,
+    "target_id": 89,
+    "strength": 1
+   },
+   {
+    "source_id": 47,
+    "target_id": 77,
+    "strength": 5
+   },
+   {
+    "source_id": 47,
+    "target_id": 89,
+    "strength": 24
+   },
+   {
+    "source_id": 77,
+    "target_id": 89,
+    "strength": 4
+   },
+   {
+    "source_id": 6,
+    "target_id": 36,
+    "strength": 1
+   },
+   {
+    "source_id": 65,
+    "target_id": 68,
+    "strength": 2
+   },
+   {
+    "source_id": 65,
+    "target_id": 80,
+    "strength": 2
+   },
+   {
+    "source_id": 68,
+    "target_id": 80,
+    "strength": 2
+   },
+   {
+    "source_id": 6,
+    "target_id": 47,
+    "strength": 1
+   },
+   {
+    "source_id": 3,
+    "target_id": 32,
+    "strength": 1
+   },
+   {
+    "source_id": 3,
+    "target_id": 43,
+    "strength": 1
+   },
+   {
+    "source_id": 3,
+    "target_id": 60,
+    "strength": 1
+   },
+   {
+    "source_id": 3,
+    "target_id": 76,
+    "strength": 1
+   },
+   {
+    "source_id": 32,
+    "target_id": 43,
+    "strength": 1
+   },
+   {
+    "source_id": 32,
+    "target_id": 60,
+    "strength": 2
+   },
+   {
+    "source_id": 32,
+    "target_id": 76,
+    "strength": 1
+   },
+   {
+    "source_id": 43,
+    "target_id": 60,
+    "strength": 1
+   },
+   {
+    "source_id": 60,
+    "target_id": 76,
+    "strength": 1
+   },
+   {
+    "source_id": 45,
+    "target_id": 89,
+    "strength": 1
+   },
+   {
+    "source_id": 35,
+    "target_id": 67,
+    "strength": 1
+   },
+   {
+    "source_id": 35,
+    "target_id": 77,
+    "strength": 1
+   },
+   {
+    "source_id": 67,
+    "target_id": 77,
+    "strength": 2
+   },
+   {
+    "source_id": 47,
+    "target_id": 50,
+    "strength": 8
+   },
+   {
+    "source_id": 47,
+    "target_id": 58,
+    "strength": 1
+   },
+   {
+    "source_id": 47,
+    "target_id": 76,
+    "strength": 1
+   },
+   {
+    "source_id": 50,
+    "target_id": 58,
+    "strength": 1
+   },
+   {
+    "source_id": 50,
+    "target_id": 76,
+    "strength": 2
+   },
+   {
+    "source_id": 50,
+    "target_id": 77,
+    "strength": 5
+   },
+   {
+    "source_id": 58,
+    "target_id": 76,
+    "strength": 1
+   },
+   {
+    "source_id": 58,
+    "target_id": 77,
+    "strength": 1
+   },
+   {
+    "source_id": 58,
+    "target_id": 89,
+    "strength": 1
+   },
+   {
+    "source_id": 76,
+    "target_id": 77,
+    "strength": 2
+   },
+   {
+    "source_id": 47,
+    "target_id": 83,
+    "strength": 7
+   },
+   {
+    "source_id": 83,
+    "target_id": 89,
+    "strength": 4
+   },
+   {
+    "source_id": 22,
+    "target_id": 50,
+    "strength": 1
+   },
+   {
+    "source_id": 22,
+    "target_id": 89,
+    "strength": 2
+   },
+   {
+    "source_id": 22,
+    "target_id": 71,
+    "strength": 5
+   },
+   {
+    "source_id": 50,
+    "target_id": 83,
+    "strength": 1
+   },
+   {
+    "source_id": 50,
+    "target_id": 67,
+    "strength": 8
+   },
+   {
+    "source_id": 47,
+    "target_id": 52,
+    "strength": 1
+   },
+   {
+    "source_id": 52,
+    "target_id": 83,
+    "strength": 1
+   },
+   {
+    "source_id": 72,
+    "target_id": 89,
+    "strength": 1
+   },
+   {
+    "source_id": 47,
+    "target_id": 67,
+    "strength": 2
+   },
+   {
+    "source_id": 8,
+    "target_id": 81,
+    "strength": 9
+   },
+   {
+    "source_id": 7,
+    "target_id": 89,
+    "strength": 4
+   },
+   {
+    "source_id": 7,
+    "target_id": 67,
+    "strength": 2
+   },
+   {
+    "source_id": 1,
+    "target_id": 22,
+    "strength": 1
+   },
+   {
+    "source_id": 1,
+    "target_id": 47,
+    "strength": 1
+   },
+   {
+    "source_id": 1,
+    "target_id": 71,
+    "strength": 1
+   },
+   {
+    "source_id": 1,
+    "target_id": 73,
+    "strength": 1
+   },
+   {
+    "source_id": 1,
+    "target_id": 89,
+    "strength": 1
+   },
+   {
+    "source_id": 22,
+    "target_id": 47,
+    "strength": 1
+   },
+   {
+    "source_id": 22,
+    "target_id": 73,
+    "strength": 1
+   },
+   {
+    "source_id": 47,
+    "target_id": 71,
+    "strength": 1
+   },
+   {
+    "source_id": 47,
+    "target_id": 73,
+    "strength": 2
+   },
+   {
+    "source_id": 71,
+    "target_id": 73,
+    "strength": 1
+   },
+   {
+    "source_id": 71,
+    "target_id": 89,
+    "strength": 1
+   },
+   {
+    "source_id": 73,
+    "target_id": 89,
+    "strength": 2
+   },
+   {
+    "source_id": 23,
+    "target_id": 30,
+    "strength": 2
+   },
+   {
+    "source_id": 23,
+    "target_id": 47,
+    "strength": 1
+   },
+   {
+    "source_id": 30,
+    "target_id": 47,
+    "strength": 2
+   },
+   {
+    "source_id": 44,
+    "target_id": 47,
+    "strength": 2
+   },
+   {
+    "source_id": 44,
+    "target_id": 89,
+    "strength": 2
+   },
+   {
+    "source_id": 4,
+    "target_id": 47,
+    "strength": 1
+   },
+   {
+    "source_id": 4,
+    "target_id": 89,
+    "strength": 1
+   },
+   {
+    "source_id": 75,
+    "target_id": 76,
+    "strength": 1
+   },
+   {
+    "source_id": 7,
+    "target_id": 30,
+    "strength": 1
+   },
+   {
+    "source_id": 7,
+    "target_id": 44,
+    "strength": 1
+   },
+   {
+    "source_id": 7,
+    "target_id": 47,
+    "strength": 2
+   },
+   {
+    "source_id": 7,
+    "target_id": 73,
+    "strength": 1
+   },
+   {
+    "source_id": 30,
+    "target_id": 34,
+    "strength": 1
+   },
+   {
+    "source_id": 30,
+    "target_id": 44,
+    "strength": 1
+   },
+   {
+    "source_id": 30,
+    "target_id": 73,
+    "strength": 1
+   },
+   {
+    "source_id": 30,
+    "target_id": 81,
+    "strength": 1
+   },
+   {
+    "source_id": 30,
+    "target_id": 89,
+    "strength": 1
+   },
+   {
+    "source_id": 34,
+    "target_id": 44,
+    "strength": 1
+   },
+   {
+    "source_id": 34,
+    "target_id": 47,
+    "strength": 1
+   },
+   {
+    "source_id": 34,
+    "target_id": 73,
+    "strength": 1
+   },
+   {
+    "source_id": 34,
+    "target_id": 89,
+    "strength": 1
+   },
+   {
+    "source_id": 44,
+    "target_id": 73,
+    "strength": 1
+   },
+   {
+    "source_id": 44,
+    "target_id": 81,
+    "strength": 1
+   },
+   {
+    "source_id": 47,
+    "target_id": 81,
+    "strength": 2
+   },
+   {
+    "source_id": 73,
+    "target_id": 81,
+    "strength": 1
+   },
+   {
+    "source_id": 67,
+    "target_id": 81,
+    "strength": 2
+   },
+   {
+    "source_id": 50,
+    "target_id": 68,
+    "strength": 1
+   },
+   {
+    "source_id": 68,
+    "target_id": 76,
+    "strength": 3
+   },
+   {
+    "source_id": 50,
+    "target_id": 85,
+    "strength": 2
+   },
+   {
+    "source_id": 85,
+    "target_id": 89,
+    "strength": 1
+   },
+   {
+    "source_id": 47,
+    "target_id": 85,
+    "strength": 1
+   },
+   {
+    "source_id": 77,
+    "target_id": 85,
+    "strength": 1
+   },
+   {
+    "source_id": 9,
+    "target_id": 25,
+    "strength": 1
+   },
+   {
+    "source_id": 9,
+    "target_id": 50,
+    "strength": 1
+   },
+   {
+    "source_id": 9,
+    "target_id": 77,
+    "strength": 1
+   },
+   {
+    "source_id": 25,
+    "target_id": 50,
+    "strength": 3
+   },
+   {
+    "source_id": 25,
+    "target_id": 77,
+    "strength": 1
+   },
+   {
+    "source_id": 8,
+    "target_id": 22,
+    "strength": 1
+   },
+   {
+    "source_id": 8,
+    "target_id": 71,
+    "strength": 1
+   },
+   {
+    "source_id": 70,
+    "target_id": 86,
+    "strength": 1
+   },
+   {
+    "source_id": 70,
+    "target_id": 89,
+    "strength": 2
+   },
+   {
+    "source_id": 18,
+    "target_id": 37,
+    "strength": 1
+   },
+   {
+    "source_id": 18,
+    "target_id": 89,
+    "strength": 1
+   },
+   {
+    "source_id": 37,
+    "target_id": 89,
+    "strength": 1
+   },
+   {
+    "source_id": 47,
+    "target_id": 56,
+    "strength": 1
+   },
+   {
+    "source_id": 56,
+    "target_id": 89,
+    "strength": 1
+   },
+   {
+    "source_id": 11,
+    "target_id": 13,
+    "strength": 1
+   },
+   {
+    "source_id": 11,
+    "target_id": 55,
+    "strength": 1
+   },
+   {
+    "source_id": 11,
+    "target_id": 61,
+    "strength": 1
+   },
+   {
+    "source_id": 11,
+    "target_id": 69,
+    "strength": 1
+   },
+   {
+    "source_id": 13,
+    "target_id": 55,
+    "strength": 1
+   },
+   {
+    "source_id": 13,
+    "target_id": 61,
+    "strength": 1
+   },
+   {
+    "source_id": 13,
+    "target_id": 69,
+    "strength": 1
+   },
+   {
+    "source_id": 55,
+    "target_id": 61,
+    "strength": 1
+   },
+   {
+    "source_id": 55,
+    "target_id": 69,
+    "strength": 1
+   },
+   {
+    "source_id": 61,
+    "target_id": 69,
+    "strength": 1
+   },
+   {
+    "source_id": 30,
+    "target_id": 53,
+    "strength": 1
+   },
+   {
+    "source_id": 30,
+    "target_id": 75,
+    "strength": 1
+   },
+   {
+    "source_id": 53,
+    "target_id": 75,
+    "strength": 1
+   },
+   {
+    "source_id": 7,
+    "target_id": 22,
+    "strength": 1
+   },
+   {
+    "source_id": 7,
+    "target_id": 23,
+    "strength": 1
+   },
+   {
+    "source_id": 7,
+    "target_id": 71,
+    "strength": 1
+   },
+   {
+    "source_id": 22,
+    "target_id": 23,
+    "strength": 1
+   },
+   {
+    "source_id": 22,
+    "target_id": 34,
+    "strength": 1
+   },
+   {
+    "source_id": 23,
+    "target_id": 34,
+    "strength": 1
+   },
+   {
+    "source_id": 23,
+    "target_id": 71,
+    "strength": 1
+   },
+   {
+    "source_id": 34,
+    "target_id": 71,
+    "strength": 1
+   },
+   {
+    "source_id": 44,
+    "target_id": 50,
+    "strength": 1
+   },
+   {
+    "source_id": 64,
+    "target_id": 68,
+    "strength": 1
+   },
+   {
+    "source_id": 64,
+    "target_id": 76,
+    "strength": 1
+   },
+   {
+    "source_id": 48,
+    "target_id": 49,
+    "strength": 1
+   },
+   {
+    "source_id": 26,
+    "target_id": 34,
+    "strength": 1
+   },
+   {
+    "source_id": 26,
+    "target_id": 51,
+    "strength": 1
+   },
+   {
+    "source_id": 26,
+    "target_id": 62,
+    "strength": 1
+   },
+   {
+    "source_id": 26,
+    "target_id": 67,
+    "strength": 1
+   },
+   {
+    "source_id": 26,
+    "target_id": 90,
+    "strength": 1
+   },
+   {
+    "source_id": 26,
+    "target_id": 92,
+    "strength": 1
+   },
+   {
+    "source_id": 34,
+    "target_id": 50,
+    "strength": 1
+   },
+   {
+    "source_id": 34,
+    "target_id": 51,
+    "strength": 1
+   },
+   {
+    "source_id": 34,
+    "target_id": 62,
+    "strength": 1
+   },
+   {
+    "source_id": 34,
+    "target_id": 67,
+    "strength": 2
+   },
+   {
+    "source_id": 34,
+    "target_id": 90,
+    "strength": 1
+   },
+   {
+    "source_id": 34,
+    "target_id": 92,
+    "strength": 1
+   },
+   {
+    "source_id": 34,
+    "target_id": 93,
+    "strength": 1
+   },
+   {
+    "source_id": 50,
+    "target_id": 51,
+    "strength": 1
+   },
+   {
+    "source_id": 50,
+    "target_id": 62,
+    "strength": 1
+   },
+   {
+    "source_id": 50,
+    "target_id": 90,
+    "strength": 1
+   },
+   {
+    "source_id": 50,
+    "target_id": 92,
+    "strength": 1
+   },
+   {
+    "source_id": 51,
+    "target_id": 62,
+    "strength": 1
+   },
+   {
+    "source_id": 51,
+    "target_id": 67,
+    "strength": 1
+   },
+   {
+    "source_id": 51,
+    "target_id": 81,
+    "strength": 1
+   },
+   {
+    "source_id": 51,
+    "target_id": 90,
+    "strength": 1
+   },
+   {
+    "source_id": 51,
+    "target_id": 92,
+    "strength": 2
+   },
+   {
+    "source_id": 51,
+    "target_id": 93,
+    "strength": 1
+   },
+   {
+    "source_id": 62,
+    "target_id": 67,
+    "strength": 1
+   },
+   {
+    "source_id": 62,
+    "target_id": 81,
+    "strength": 1
+   },
+   {
+    "source_id": 62,
+    "target_id": 90,
+    "strength": 1
+   },
+   {
+    "source_id": 62,
+    "target_id": 92,
+    "strength": 1
+   },
+   {
+    "source_id": 62,
+    "target_id": 93,
+    "strength": 1
+   },
+   {
+    "source_id": 67,
+    "target_id": 90,
+    "strength": 1
+   },
+   {
+    "source_id": 67,
+    "target_id": 92,
+    "strength": 1
+   },
+   {
+    "source_id": 67,
+    "target_id": 93,
+    "strength": 1
+   },
+   {
+    "source_id": 81,
+    "target_id": 90,
+    "strength": 2
+   },
+   {
+    "source_id": 81,
+    "target_id": 92,
+    "strength": 1
+   },
+   {
+    "source_id": 90,
+    "target_id": 92,
+    "strength": 1
+   },
+   {
+    "source_id": 90,
+    "target_id": 93,
+    "strength": 1
+   },
+   {
+    "source_id": 92,
+    "target_id": 93,
+    "strength": 1
+   },
+   {
+    "source_id": 8,
+    "target_id": 50,
+    "strength": 4
+   },
+   {
+    "source_id": 67,
+    "target_id": 68,
+    "strength": 1
+   },
+   {
+    "source_id": 25,
+    "target_id": 46,
+    "strength": 5
+   },
+   {
+    "source_id": 25,
+    "target_id": 80,
+    "strength": 1
+   },
+   {
+    "source_id": 46,
+    "target_id": 80,
+    "strength": 1
+   },
+   {
+    "source_id": 25,
+    "target_id": 40,
+    "strength": 1
+   },
+   {
+    "source_id": 19,
+    "target_id": 82,
+    "strength": 3
+   },
+   {
+    "source_id": 19,
+    "target_id": 50,
+    "strength": 1
+   },
+   {
+    "source_id": 41,
+    "target_id": 87,
+    "strength": 1
+   },
+   {
+    "source_id": 8,
+    "target_id": 27,
+    "strength": 1
+   },
+   {
+    "source_id": 12,
+    "target_id": 19,
+    "strength": 1
+   },
+   {
+    "source_id": 12,
+    "target_id": 71,
+    "strength": 1
+   },
+   {
+    "source_id": 19,
+    "target_id": 71,
+    "strength": 1
+   },
+   {
+    "source_id": 19,
+    "target_id": 25,
+    "strength": 1
+   },
+   {
+    "source_id": 2,
+    "target_id": 39,
+    "strength": 1
+   },
+   {
+    "source_id": 2,
+    "target_id": 50,
+    "strength": 1
+   },
+   {
+    "source_id": 2,
+    "target_id": 81,
+    "strength": 1
+   },
+   {
+    "source_id": 39,
+    "target_id": 50,
+    "strength": 1
+   },
+   {
+    "source_id": 39,
+    "target_id": 81,
+    "strength": 1
+   },
+   {
+    "source_id": 50,
+    "target_id": 84,
+    "strength": 1
+   },
+   {
+    "source_id": 12,
+    "target_id": 81,
+    "strength": 2
+   },
+   {
+    "source_id": 8,
+    "target_id": 12,
+    "strength": 1
+   },
+   {
+    "source_id": 8,
+    "target_id": 82,
+    "strength": 4
+   },
+   {
+    "source_id": 12,
+    "target_id": 50,
+    "strength": 1
+   },
+   {
+    "source_id": 12,
+    "target_id": 82,
+    "strength": 1
+   },
+   {
+    "source_id": 14,
+    "target_id": 54,
+    "strength": 1
+   },
+   {
+    "source_id": 14,
+    "target_id": 74,
+    "strength": 1
+   },
+   {
+    "source_id": 14,
+    "target_id": 81,
+    "strength": 1
+   },
+   {
+    "source_id": 14,
+    "target_id": 90,
+    "strength": 1
+   },
+   {
+    "source_id": 54,
+    "target_id": 74,
+    "strength": 1
+   },
+   {
+    "source_id": 54,
+    "target_id": 81,
+    "strength": 1
+   },
+   {
+    "source_id": 54,
+    "target_id": 90,
+    "strength": 1
+   },
+   {
+    "source_id": 74,
+    "target_id": 81,
+    "strength": 1
+   },
+   {
+    "source_id": 74,
+    "target_id": 90,
+    "strength": 1
+   },
+   {
+    "source_id": 25,
+    "target_id": 63,
+    "strength": 1
+   },
+   {
+    "source_id": 7,
+    "target_id": 8,
+    "strength": 1
+   },
+   {
+    "source_id": 7,
+    "target_id": 33,
+    "strength": 1
+   },
+   {
+    "source_id": 7,
+    "target_id": 37,
+    "strength": 1
+   },
+   {
+    "source_id": 8,
+    "target_id": 33,
+    "strength": 1
+   },
+   {
+    "source_id": 8,
+    "target_id": 37,
+    "strength": 1
+   },
+   {
+    "source_id": 33,
+    "target_id": 37,
+    "strength": 1
+   },
+   {
+    "source_id": 33,
+    "target_id": 50,
+    "strength": 1
+   },
+   {
+    "source_id": 33,
+    "target_id": 81,
+    "strength": 1
+   },
+   {
+    "source_id": 33,
+    "target_id": 82,
+    "strength": 1
+   },
+   {
+    "source_id": 37,
+    "target_id": 50,
+    "strength": 1
+   },
+   {
+    "source_id": 37,
+    "target_id": 81,
+    "strength": 1
+   },
+   {
+    "source_id": 37,
+    "target_id": 82,
+    "strength": 1
+   },
+   {
+    "source_id": 95,
+    "target_id": 7,
+    "strength": 1
+   },
+   {
+    "source_id": 95,
+    "target_id": 8,
+    "strength": 1
+   },
+   {
+    "source_id": 95,
+    "target_id": 33,
+    "strength": 1
+   },
+   {
+    "source_id": 95,
+    "target_id": 37,
+    "strength": 1
+   },
+   {
+    "source_id": 95,
+    "target_id": 50,
+    "strength": 1
+   },
+   {
+    "source_id": 95,
+    "target_id": 53,
+    "strength": 1
+   },
+   {
+    "source_id": 95,
+    "target_id": 70,
+    "strength": 1
+   },
+   {
+    "source_id": 95,
+    "target_id": 81,
+    "strength": 1
+   },
+   {
+    "source_id": 95,
+    "target_id": 82,
+    "strength": 1
+   }
+  ]
+ },
+ "clusters": [
+  {
+   "cluster": 1,
+   "label": "Cette étude"
+  },
+  {
+   "cluster": 2,
+   "label": "Prototypes solaires à adsorption"
+  },
+  {
+   "cluster": 3,
+   "label": "Modélisation numérique (0D/1D, CFD, 3D)"
+  },
+  {
+   "cluster": 4,
+   "label": "Fondements du froid et de la sorption"
+  },
+  {
+   "cluster": 5,
+   "label": "Transferts thermiques et capteurs solaires"
+  },
+  {
+   "cluster": 6,
+   "label": "Travaux camerounais et tropicaux"
+  },
+  {
+   "cluster": 7,
+   "label": "Contexte énergétique et besoin de froid"
+  }
+ ]
+}
